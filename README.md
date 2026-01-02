@@ -1,6 +1,6 @@
 ### Bem vindos ao meu Perfil Eu sou O Eduardo 👋
 
-##  4º Período da faculdade de Ciência da computação.
+##  5º Período da faculdade de Ciência da computação.
 
 Sou desenvolvedor de software, tenho conhecimento nas tecnologias JavaScript,Bootstrap, Python e C, Atualmente desenvolvo alguns projetos pessoais e estou estudando Python.
 
