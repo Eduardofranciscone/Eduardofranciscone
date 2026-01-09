@@ -2,10 +2,10 @@
 
 ##  5º Período da faculdade de Ciência da computação.
 
-Sou desenvolvedor de software, tenho conhecimento nas tecnologias JavaScript,Bootstrap, Python e C, Atualmente desenvolvo alguns projetos pessoais e estou estudando Python.
+Sou desenvolvedor de software, tenho conhecimento nas tecnologias HTML, CSS, JavaScript,Bootstrap, Python e Git. Atualmente desenvolvo alguns projetos pessoais e estou estudando Python e banco de dados.
 
 - 🔭 Atualmente desenvolvo projetos pessoais para ampliar meus conhecimentos
-- 🌱 Estudando JavaScript  e Python.
+- 🌱 Estudando JavaScript  e Python e banco de dados.
 - 📫 Contate-me: eduardofranciscone7@gmail.com
 
 <div align="center">
@@ -20,7 +20,7 @@ Sou desenvolvedor de software, tenho conhecimento nas tecnologias JavaScript,Boo
   <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"> 
   <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
   <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
+  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
     
 
                  
