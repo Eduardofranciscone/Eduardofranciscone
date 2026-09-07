@@ -2,7 +2,7 @@
 
 ## 🎓 Estudante de Ciência da Computação – 5º período
 
-Sou desenvolvedor de software, tenho conhecimento nas tecnologias HTML, CSS, JavaScript,Bootstrap, Python e Git. Atualmente desenvolvo alguns projetos pessoais e estou estudando Python e banco de dados.
+Sou desenvolvedor de software, tenho conhecimento nas tecnologias HTML, CSS, JavaScript,Bootstrap, Python e Git, SQL. Atualmente desenvolvo alguns projetos pessoais e estou estudando Python e banco de dados.
 
 - 🔭 Atualmente desenvolvo projetos pessoais para ampliar meus conhecimentos
 - 🌱 Estudando JavaScript  e Python e banco de dados.
