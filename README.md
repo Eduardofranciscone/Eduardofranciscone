@@ -5,23 +5,9 @@
 
 Atualmente estou aprofundando meus conhecimentos em Python e SQL, buscando desenvolver habilidades em programação, lógica, manipulação de dados e integração com bancos de dados.
 
-Tenho interesse em desenvolvimento de software e estou sempre buscando aplicar meus conhecimentos em projetos práticos, explorando novas tecnologias e aprimorando minhas habilidades técnicas.
+### 💼 Objetivo profissional
 
-### 🚀 Tecnologias e ferramentas
-
-**Principais focos de estudo:**
-
-- Python
-- SQL e Banco de Dados
-- Modelagem e manipulação de dados
-
-**Outras tecnologias e ferramentas:**
-
-- JavaScript
-- Git e GitHub
-- HTML E Css
-- Bootstrap
-  
+Busco uma oportunidade de **estágio na área de Tecnologia**, onde possa aplicar meus conhecimentos, participar de projetos reais, aprender com profissionais experientes e evoluir como desenvolvedor.
 
 ### 📚 Atualmente estudando
 
@@ -30,9 +16,6 @@ Tenho interesse em desenvolvimento de software e estou sempre buscando aplicar m
 - Integração entre aplicações Python e bancos de dados.
 - Boas práticas de programação e organização de código.
 
-### 💼 Objetivo profissional
-
-Busco uma oportunidade de **estágio na área de Tecnologia**, onde possa aplicar meus conhecimentos, participar de projetos reais, aprender com profissionais experientes e evoluir como desenvolvedor.
 
 ### 📫 Contato
 
