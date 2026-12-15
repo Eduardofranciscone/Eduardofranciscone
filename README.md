@@ -1,9 +1,7 @@
-# Olá! Eu sou o Eduardo 👋
+<div align="center"> # Olá! Eu sou o Eduardo 👋 </div>
 
 🎓 Estudante de **Ciência da Computação – 5º período**
-💻 Desenvolvedor em formação, com foco em **Python e Banco de Dados**.
-
-Atualmente estou aprofundando meus conhecimentos em Python e SQL, buscando desenvolver habilidades em programação, lógica, manipulação de dados e integração com bancos de dados.
+💻 Desenvolvedor em formação, com foco em **Python, Banco de dados e Automação**.
 
 ### 💼 Objetivo profissional
 
@@ -14,7 +12,7 @@ Busco uma oportunidade de **estágio na área de Tecnologia**, onde possa aplica
 - Desenvolvimento com Python.
 - Consultas SQL e manipulação de bancos de dados.
 - Integração entre aplicações Python e bancos de dados.
-- Boas práticas de programação e organização de código.
+- Automação.
 
 
 ### 📫 Contato
@@ -24,11 +22,11 @@ Busco uma oportunidade de **estágio na área de Tecnologia**, onde possa aplica
 
 ### 🛠️ Tecnologias
 
-<!-- <div align="center">
+div align="center">
   <a href="https://github.com/Eduardofranciscone">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Eduardofranciscone&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardofranciscone&layout=compact&langs_count=7&theme=dracula"/>
-</div> -->
+</div> 
  
   <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
